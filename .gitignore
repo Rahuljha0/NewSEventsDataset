@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and local runtime
+logs/
+db/quality.db
+
+# Virtual environments
+venv/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+*.log
